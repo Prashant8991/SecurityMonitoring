@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+venv/
+*.egg-info/
+.eggs/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*~
+tempCodeRunnerFile.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local DB / secrets (do not commit)
+*.db
+*.mdf
+*.ldf
+.env.local
